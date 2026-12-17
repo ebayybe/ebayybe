@@ -1,5 +1,5 @@
 {
- "key": "cba184b7",
+ "key": "17d312f8",
  "stars": 8,
  "contributions": 145,
  "repos": 8,
@@ -108,9 +108,13 @@
    {
     "c": 0,
     "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
     "today": true
    },
-   null,
    null,
    null
   ]
